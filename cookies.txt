@@ -1,0 +1,6 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+juristunanova.wixsite.com	TRUE	/	FALSE	1999999999	XSRF-TOKEN	1756154618|45nOcrpl9h_U
+juristunanova.wixsite.com	TRUE	/	FALSE	1999999999	SameSite	None
+juristunanova.wixsite.com	TRUE	/	FALSE	1999999999	ssr-caching	cache#desc=miss#varnish=miss#dc#desc=ireland-pub_g
+
